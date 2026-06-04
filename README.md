@@ -4,6 +4,7 @@ Technical demo of a top-down shooter.
 ## Implemented features
 - Movement
 - Shooting
+- Alternative shooting mode
 - Character switching
 - Flashlight
 - Simple UI
