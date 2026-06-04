@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 321284a90fc57184d962c8a5b0cb0bf2, type: 3}
+  m_Name: EladaCombatData
+  m_EditorClassIdentifier: 
+  _name: Shotgun
+  _mode: 3
+  _spreadAngle: 45
+  _reloadTime: 1.2
+  _magazineCapacity: 2
+  _ammunition: 500
+  _bulletsUsedCount: 1
+  _bullet: {fileID: 2859290954836528702, guid: 0768d83c52597c942aefe86fb1597791, type: 3}
+  _shotEffect: {fileID: 5316669680673102530, guid: f5368f399bb82254c9df1a901f32e36e, type: 3}
+  _cameraShakeDuration: 0.1
+  _cameraShakeAmount: 0.8
+  _shotSound: {fileID: 8300000, guid: bfcccea0bfed5c547bdc858c6dd7a360, type: 3}
+  _reloadingSound: {fileID: 8300000, guid: d019555ae06b5e44a85f5d8552bf70c4, type: 3}
+  _misfireSound: {fileID: 8300000, guid: 9edaaa24a5c6d8043b6bfa974d63b11d, type: 3}
+  _shotPointPosition: {x: 0.113, y: 0.8707, z: 0}
+  _modeAlternative: 1
+  _spreadAngleAlternative: 5
+  _bulletsUsedCountAlternative: 2
+  _bulletAlternative: {fileID: 2859290954836528702, guid: 0768d83c52597c942aefe86fb1597791, type: 3}
+  _shotEffectAlternative: {fileID: 5316669680673102530, guid: f5368f399bb82254c9df1a901f32e36e, type: 3}
+  _cameraShakeDurationAlternative: 0
+  _cameraShakeAmountAlternative: 0
+  _fireRate: 0
+  _fireRateAlternative: 0
+  _shotCooldown: 0.5
+  _shotCooldownAlternative: 0.5
+  _bulletsCount: 15
+  _bulletsCountAlternative: 15

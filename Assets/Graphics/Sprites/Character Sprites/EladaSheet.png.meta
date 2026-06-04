@@ -1,0 +1,963 @@
+fileFormatVersion: 2
+guid: c27c155ad649a32429e4105bb31940ec
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EladaSheetReloading_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424c8bc674d86674387140fc50c3f5d2
+      internalID: -1836679711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d81b57a7701c0ab40b7f6e92c9d5c7dc
+      internalID: -1496180814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ee1217fb7173b9418b2472d5b2386e6
+      internalID: 1409615096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_3
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1dfce297cbacec4da2a67714a8cd7b2
+      internalID: -987952527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_4
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1090513cf011a454582d3cf505b7123f
+      internalID: -617253565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_5
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc5f88f39d1a626448e48260ffb6e422
+      internalID: -578163074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_6
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32e6a38b7eece8e4099d8b3e12d13ee7
+      internalID: -998587695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_7
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 755cbf933f5317645819c3cf766d4801
+      internalID: 1880792446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_8
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fba953a5b2f88fb4bb0867daad318826
+      internalID: 1498020605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_9
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67804f4ba2336ca48af30f662a96127f
+      internalID: -606038818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetReloading_10
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 233
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56797d71bf964e74fa946f9be5ef248f
+      internalID: 978688199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 201
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4d10c6c341126e4f8003a833443488d
+      internalID: 1531237898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 195
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 648bfaf377b2b9c44b8c27fa68666314
+      internalID: 1084952411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 194
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b96ab4b61502546906c257c4fc622a
+      internalID: -2121228586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_3
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 189
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff5f2f4b451aee4784868a29a134d57
+      internalID: -1445675636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_4
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 186
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1538533e356b9242bb4b6372ffcf565
+      internalID: -1258219388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_5
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 189
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebfa5b83ec5914f41abd624bb659f2c6
+      internalID: -1553935810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_6
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 194
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed79cafaafe8e594f9f77ff800b5440f
+      internalID: -126062729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_7
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 195
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54e7883dcc0359743a431f1bf3072cb7
+      internalID: 257788157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_8
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 201
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb0ef5818c49c2e47a730f95cdbc7870
+      internalID: 699483627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_9
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 195
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a09bf24faebd16428d978d94abfd5db
+      internalID: 1763412329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_10
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 194
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a86afa341546b4cb2d329aec0eaf71
+      internalID: 621488658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_11
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 189
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 602e2fe950bcd014aa864c792bdc32fc
+      internalID: 1961200275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_12
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 186
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce2883de4e57818428bfb26f0daa8d45
+      internalID: 739020450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_13
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 189
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68d0046064d9bfe43a808c48dda52599
+      internalID: -2001376878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_14
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 194
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9ad8c7e1765eef4ab64b0dbb9d2ee0f
+      internalID: 2118051324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetLegs_15
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 195
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe7a230b1c8f604f932e73d92d7b063
+      internalID: -109485849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetShooting_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 121
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.47, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9b769250d236b4492028daf6dbbfbf
+      internalID: 1243117466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetShooting_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 121
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.47, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 532f623d4da2e434282e46a1b6bb722b
+      internalID: -1860609876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetShooting_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 121
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.47, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ca61a19a03e5d4d813aa9dabe91d78
+      internalID: 1416519651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetShooting_3
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 121
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.47, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f8eb1a35509214583ef6bbd3c286c0
+      internalID: 750329376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetTurret_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 64
+        width: 21
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177ec30f6d8d74b4989a67f4837f63e1
+      internalID: -457228138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetTurret_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 64
+        width: 21
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ea041191b82dc468966728d18e5423
+      internalID: 167420237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetTurret_2
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 64
+        width: 21
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30a85fa7962d664782f9b64d5452a3b
+      internalID: 1873680879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheetTurret_3
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 21
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6d2e63048b82e428f80bd89fd91009
+      internalID: -1160937797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 38
+        height: 64
+      alignment: 9
+      pivot: {x: 0.49, y: 0.29}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a66cd80d9ac8c40839cab110334cc4
+      internalID: -2105005695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheet_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 2
+        width: 21
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c2b429d192f12e4da4c4eacd9359e40
+      internalID: -1083770754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EladaSheet_2
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 6
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be282d0260edb14e92fc52e0842a14c
+      internalID: 484623868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      EladaSheetLegs_0: 1531237898
+      EladaSheetLegs_1: 1084952411
+      EladaSheetLegs_10: 621488658
+      EladaSheetLegs_11: 1961200275
+      EladaSheetLegs_12: 739020450
+      EladaSheetLegs_13: -2001376878
+      EladaSheetLegs_14: 2118051324
+      EladaSheetLegs_15: -109485849
+      EladaSheetLegs_2: -2121228586
+      EladaSheetLegs_3: -1445675636
+      EladaSheetLegs_4: -1258219388
+      EladaSheetLegs_5: -1553935810
+      EladaSheetLegs_6: -126062729
+      EladaSheetLegs_7: 257788157
+      EladaSheetLegs_8: 699483627
+      EladaSheetLegs_9: 1763412329
+      EladaSheetReloading_0: -1836679711
+      EladaSheetReloading_1: -1496180814
+      EladaSheetReloading_10: 978688199
+      EladaSheetReloading_2: 1409615096
+      EladaSheetReloading_3: -987952527
+      EladaSheetReloading_4: -617253565
+      EladaSheetReloading_5: -578163074
+      EladaSheetReloading_6: -998587695
+      EladaSheetReloading_7: 1880792446
+      EladaSheetReloading_8: 1498020605
+      EladaSheetReloading_9: -606038818
+      EladaSheetShooting_0: 1243117466
+      EladaSheetShooting_1: -1860609876
+      EladaSheetShooting_2: 1416519651
+      EladaSheetShooting_3: 750329376
+      EladaSheetTurret_0: -457228138
+      EladaSheetTurret_1: 167420237
+      EladaSheetTurret_2: 1873680879
+      EladaSheetTurret_3: -1160937797
+      EladaSheet_0: -2105005695
+      EladaSheet_1: -1083770754
+      EladaSheet_2: 484623868
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

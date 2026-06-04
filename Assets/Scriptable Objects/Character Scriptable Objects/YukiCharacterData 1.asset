@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 288ddff7620014649a7bd76f5392422f, type: 3}
+  m_Name: YukiCharacterData 1
+  m_EditorClassIdentifier: 
+  _name: Yuki
+  _maxHealth: 300
+  _walkingSpeed: 3
+  _dashForce: 12
+  _dashDuration: 0.2
+  _dashCooldown: 0.8
+  _rotationSpeed: 10
+  _combatData: {fileID: 11400000, guid: 238039da80a9c1c45a1fbc9483177353, type: 2}
+  _abilityData: {fileID: 0}
+  _bodySprite: {fileID: -5721109685788689872, guid: 579f7ce2a2f491c45aa90b1feffd3e20, type: 3}
+  _bodyAnimatorController: {fileID: 9100000, guid: 29ad333cadf0eac4c97672629251d252, type: 2}
+  _legsSprite: {fileID: -979174796442467760, guid: 579f7ce2a2f491c45aa90b1feffd3e20, type: 3}
+  _legsAnimatorController: {fileID: 9100000, guid: 66deded9693b8754aa8719727ab43d8a, type: 2}

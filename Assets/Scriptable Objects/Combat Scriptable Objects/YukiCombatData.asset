@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 321284a90fc57184d962c8a5b0cb0bf2, type: 3}
+  m_Name: YukiCombatData
+  m_EditorClassIdentifier: 
+  _name: MP5
+  _mode: 0
+  _spreadAngle: 10
+  _reloadTime: 1.4
+  _magazineCapacity: 30
+  _ammunition: 900
+  _bulletsUsedCount: 1
+  _bullet: {fileID: 2859290954836528702, guid: 3c13223414739404ebcfd6cd131aed76, type: 3}
+  _shotEffect: {fileID: 5316669680673102530, guid: 988ab7d779fa74748a095d08f45c8c0f, type: 3}
+  _cameraShakeDuration: 0.1
+  _cameraShakeAmount: 0.3
+  _shotSound: {fileID: 8300000, guid: 8ead8da03eed2bc468ed9e834acf983e, type: 3}
+  _reloadingSound: {fileID: 8300000, guid: 8dea7a7ee9906e74baac4232aad04e59, type: 3}
+  _misfireSound: {fileID: 8300000, guid: 9edaaa24a5c6d8043b6bfa974d63b11d, type: 3}
+  _shotPointPosition: {x: 0.0838, y: 0.877, z: 0}
+  _modeAlternative: 2
+  _spreadAngleAlternative: 15
+  _bulletsUsedCountAlternative: 1
+  _bulletAlternative: {fileID: 2859290954836528702, guid: 3c13223414739404ebcfd6cd131aed76, type: 3}
+  _shotEffectAlternative: {fileID: 5316669680673102530, guid: 988ab7d779fa74748a095d08f45c8c0f, type: 3}
+  _cameraShakeDurationAlternative: 0.1
+  _cameraShakeAmountAlternative: 0.3
+  _fireRate: 10
+  _fireRateAlternative: 15
+  _shotCooldown: 0
+  _shotCooldownAlternative: 0.2
+  _bulletsCount: 0
+  _bulletsCountAlternative: 5

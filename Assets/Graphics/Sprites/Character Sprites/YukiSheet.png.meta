@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 579f7ce2a2f491c45aa90b1feffd3e20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -979174796442467760
+    second: YukiSheet_0
+  - first:
+      213: 8461021487479770049
+    second: YukiSheet_1
+  - first:
+      213: -4374701569862213145
+    second: YukiSheet_2
+  - first:
+      213: 2011242837718728718
+    second: YukiSheet_3
+  - first:
+      213: 670502755241196925
+    second: YukiSheet_4
+  - first:
+      213: 6252072971802356088
+    second: YukiSheet_5
+  - first:
+      213: 6118833995727085238
+    second: YukiSheet_6
+  - first:
+      213: 4233793727280821325
+    second: YukiSheet_7
+  - first:
+      213: 3674426205381873809
+    second: YukiSheet_8
+  - first:
+      213: -1903570081941133612
+    second: YukiSheet_9
+  - first:
+      213: 8339026775428416590
+    second: YukiSheet_10
+  - first:
+      213: -8099908827611604991
+    second: YukiSheet_11
+  - first:
+      213: 8475683509486273992
+    second: YukiSheet_12
+  - first:
+      213: -8835345034244642139
+    second: YukiSheet_13
+  - first:
+      213: 8399504540544843238
+    second: YukiSheet_14
+  - first:
+      213: 6934566127859207911
+    second: YukiSheet_15
+  - first:
+      213: -1340663746321923738
+    second: YukiSheet_16
+  - first:
+      213: -4636924953825178378
+    second: YukiSheet_17
+  - first:
+      213: 190420330631106713
+    second: YukiSheet_18
+  - first:
+      213: 4971083105306183188
+    second: YukiSheet_19
+  - first:
+      213: -7450474060804340202
+    second: YukiSheet_20
+  - first:
+      213: -3240808699521673339
+    second: YukiSheet_21
+  - first:
+      213: 1233702085315232825
+    second: YukiSheet_22
+  - first:
+      213: -544966007048864157
+    second: YukiSheet_23
+  - first:
+      213: 1300587343647846855
+    second: YukiSheet_24
+  - first:
+      213: -7962906212880481833
+    second: YukiSheet_25
+  - first:
+      213: -1088415191584623541
+    second: YukiSheet_26
+  - first:
+      213: -5840797483083731967
+    second: YukiSheet_27
+  - first:
+      213: 4131536411183736760
+    second: YukiSheet_28
+  - first:
+      213: -1229536416898601741
+    second: YukiSheet_29
+  - first:
+      213: -168165895881055961
+    second: YukiSheet_30
+  - first:
+      213: -5721109685788689872
+    second: YukiSheet_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: YukiSheetLegs_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 203
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0520805e5b54962f0800000000000000
+      internalID: -979174796442467760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_1
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 197
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbcd26e6369b6570800000000000000
+      internalID: 8461021487479770049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_2
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 196
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1e402b910f943c0800000000000000
+      internalID: -4374701569862213145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 191
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00064374be59eb10800000000000000
+      internalID: 2011242837718728718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_4
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 188
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d721314ba1e4900800000000000000
+      internalID: 670502755241196925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_5
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 191
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879a9123e33d3c650800000000000000
+      internalID: 6252072971802356088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_6
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 196
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be95e2a9177ae450800000000000000
+      internalID: 6118833995727085238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_7
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 197
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44b9de96f471ca30800000000000000
+      internalID: 4233793727280821325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_8
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 203
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1905c257a2f2ef230800000000000000
+      internalID: 3674426205381873809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_9
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 197
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d666d498192595e0800000000000000
+      internalID: -1903570081941133612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_10
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 196
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44c1e19bac2ab370800000000000000
+      internalID: 8339026775428416590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_11
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 191
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108d82126d7579f80800000000000000
+      internalID: -8099908827611604991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_12
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 188
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5c09bee3daf9570800000000000000
+      internalID: 8475683509486273992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_13
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 191
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa26d5c08c826580800000000000000
+      internalID: -8835345034244642139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_14
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 196
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edb47c80e8019470800000000000000
+      internalID: 8399504540544843238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetLegs_15
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 197
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee018207278c3060800000000000000
+      internalID: 6934566127859207911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661cc350d61056de0800000000000000
+      internalID: -1340663746321923738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetShooting_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc0b1d625556afb0800000000000000
+      internalID: -4636924953825178378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9909745284284a200800000000000000
+      internalID: 190420330631106713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41688b01fb5dcf440800000000000000
+      internalID: 4971083105306183188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616ce75e0599a9890800000000000000
+      internalID: -7450474060804340202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_4
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587d30888a55603d0800000000000000
+      internalID: -3240808699521673339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9348fd9928dfe1110800000000000000
+      internalID: 1233702085315232825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_6
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e703fcd44ef68f0800000000000000
+      internalID: -544966007048864157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1bf795c4d9c0210800000000000000
+      internalID: 1300587343647846855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_8
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d102891df21e7190800000000000000
+      internalID: -7962906212880481833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_9
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44b571662c25e0f0800000000000000
+      internalID: -1088415191584623541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetReloading_10
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 125
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c6ccf82a151fea0800000000000000
+      internalID: -5840797483083731967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetShooting_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 63
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7e235e97a265930800000000000000
+      internalID: 4131536411183736760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetShooting_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 63
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc2a58a42fcfeee0800000000000000
+      internalID: -1229536416898601741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheetShooting_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 63
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721aca8320e8aadf0800000000000000
+      internalID: -168165895881055961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YukiSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 33
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.27}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ab4817d098a90b0800000000000000
+      internalID: -5721109685788689872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4262d1cd894e8af4c90d7a05bbe133be
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      YukiSheetLegs_0: -979174796442467760
+      YukiSheetLegs_1: 8461021487479770049
+      YukiSheetLegs_10: 8339026775428416590
+      YukiSheetLegs_11: -8099908827611604991
+      YukiSheetLegs_12: 8475683509486273992
+      YukiSheetLegs_13: -8835345034244642139
+      YukiSheetLegs_14: 8399504540544843238
+      YukiSheetLegs_15: 6934566127859207911
+      YukiSheetLegs_2: -4374701569862213145
+      YukiSheetLegs_3: 2011242837718728718
+      YukiSheetLegs_4: 670502755241196925
+      YukiSheetLegs_5: 6252072971802356088
+      YukiSheetLegs_6: 6118833995727085238
+      YukiSheetLegs_7: 4233793727280821325
+      YukiSheetLegs_8: 3674426205381873809
+      YukiSheetLegs_9: -1903570081941133612
+      YukiSheetReloading_0: -1340663746321923738
+      YukiSheetReloading_1: 190420330631106713
+      YukiSheetReloading_10: -5840797483083731967
+      YukiSheetReloading_2: 4971083105306183188
+      YukiSheetReloading_3: -7450474060804340202
+      YukiSheetReloading_4: -3240808699521673339
+      YukiSheetReloading_5: 1233702085315232825
+      YukiSheetReloading_6: -544966007048864157
+      YukiSheetReloading_7: 1300587343647846855
+      YukiSheetReloading_8: -7962906212880481833
+      YukiSheetReloading_9: -1088415191584623541
+      YukiSheetShooting_0: -4636924953825178378
+      YukiSheetShooting_1: 4131536411183736760
+      YukiSheetShooting_2: -1229536416898601741
+      YukiSheetShooting_3: -168165895881055961
+      YukiSheet_0: -5721109685788689872
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

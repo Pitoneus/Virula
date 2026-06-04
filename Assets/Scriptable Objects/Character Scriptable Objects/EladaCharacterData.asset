@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 288ddff7620014649a7bd76f5392422f, type: 3}
+  m_Name: EladaCharacterData
+  m_EditorClassIdentifier: 
+  _name: Elada
+  _maxHealth: 300
+  _walkingSpeed: 3
+  _dashForce: 15
+  _dashDuration: 0.2
+  _dashCooldown: 1
+  _rotationSpeed: 10
+  _combatData: {fileID: 11400000, guid: 56f6b111d6a4e89408f98431249b5b56, type: 2}
+  _abilityData: {fileID: 0}
+  _bodySprite: {fileID: -2105005695, guid: c27c155ad649a32429e4105bb31940ec, type: 3}
+  _bodyAnimatorController: {fileID: 9100000, guid: 05eb32d5a7866d74a92854d451071c72, type: 2}
+  _legsSprite: {fileID: 1531237898, guid: c27c155ad649a32429e4105bb31940ec, type: 3}
+  _legsAnimatorController: {fileID: 9100000, guid: cf4c994485cef47498639b53d919b794, type: 2}
